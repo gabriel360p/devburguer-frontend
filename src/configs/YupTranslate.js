@@ -1,0 +1,3 @@
+import { pt } from 'yup-locales';
+import { setLocale } from 'yup';
+setLocale(pt);
